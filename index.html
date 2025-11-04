@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfólio Completo</title>
+
+    <!-- Devicon -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+    <!-- jQuery + jQuery Mobile -->
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Página Home -->
+    <div data-role="page" id="home" class="pagina">
+
+        <!-- Navbar Fixa -->
+        <div data-role="header" data-position="fixed">
+            <h1>Meu Portfólio</h1>
+            <div data-role="navbar">
+                <ul>
+                    <li><a href="#home" data-icon="home">Início</a></li>
+                    <li><a href="#projetos" data-icon="grid">Projetos</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Conteúdo Principal -->
+        <div role="main" class="ui-content center">
+            <img src="imagens/seria.JPG" alt="Minha Foto" class="profile-img">
+            <h2>Júlia Cardoso</h2>
+            <p>Desenvolvedora Web</p>
+
+            <a href="pdf/meucurriculo.pdf" download class="ui-btn ui-btn-b ui-btn-inline">Baixar Currículo</a>
+
+            <div class="social-links">
+                <a href="https://github.com/juliareisx" target="_blank">GitHub</a> |
+                <a href="https://www.linkedin.com/in/j%C3%BAlia-cardoso-reis-4a0b1b37a/" target="_blank">LinkedIn</a>
+            </div>
+
+            <!-- Linguagens -->
+            <div class="skills">
+                <h3>Linguagens e Tecnologias que uso:</h3>
+                <div class="skills-icons">
+                    <i class="devicon-html5-plain colored"></i>
+                    <i class="devicon-css3-plain colored"></i>
+                    <i class="devicon-javascript-plain colored"></i>
+                    <i class="devicon-php-plain colored"></i>
+                    <i class="devicon-jquery-plain colored"></i>
+                    <i class="devicon-csharp-plain colored"></i>
+                    <i class="devicon-figma-plain colored"></i>
+                    <i class="devicon-github-plain colored"></i>
+                    <i class="devicon-git-plain colored"></i>
+                    <i class="devicon-mysql-plain colored"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- SOBRE MIM -->
+        <section id="sobre" class="sobre fade-section">
+            <h2>Sobre Mim</h2>
+            <p>
+                Sou <strong>Desenvolvedora Web</strong>, apaixonada por tecnologia e sempre buscando transformar 
+                em interfaces criativas e funcionais. Estudo <strong>Informática para Internet</strong> e desenvolvo
+                projetos com <strong>HTML, CSS, JavaScript, PHP</strong> e <strong>jQuery Mobile</strong>.
+            </p>
+            <p>
+                Tenho interesse em <strong>design responsivo</strong>, <strong>organização digital</strong> e em
+                explorar
+                novas ferramentas que tornem a experiência do usuário mais intuitiva e agradável.
+            </p>
+            <p>
+                Meu objetivo é continuar evoluindo como desenvolvedora, participar de projetos desafiadores e colaborar
+                com
+                soluções que unam desing e funcionalidade.
+            </p>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato-home" class="contato-home fade-section">
+            <h2>Entre em Contato Comigo</h2>
+            <div class="contact-links">
+                <a href="mailto:juliareis.dev@gmail.com?subject=Contato%20Profissional&body=Olá%20Júlia,%20gostaria%20de%20falar%20sobre..."
+                    class="ui-btn ui-btn-b">📧 Enviar E-mail</a>
+                <a href="https://wa.me/5527988530723?text=Olá%20Júlia!%20Vi%20seu%20portfólio%20e%20gostaria%20de%20conversar."
+                    target="_blank" class="ui-btn ui-btn-b">💬 Falar no WhatsApp</a>
+            </div>
+        </section>
+
+        <!-- Rodapé -->
+        <footer class="footer">
+            <p>© 2025 Produzido por Júlia Cardoso Reis</p>
+        </footer>
+    </div>
+
+    <!-- Página Projetos -->
+    <div data-role="page" id="projetos" class="pagina">
+        <div data-role="header" data-position="fixed">
+            <h1>Projetos</h1> <a href="#home" data-icon="back" data-rel="back">Voltar</a>
+        </div>
+        <div role="main" class="ui-content">
+            <h3>Filtrar por categoria:</h3>
+            <div data-role="controlgroup" data-type="horizontal"> <a href="#" class="filter-btn ui-btn ui-mini"
+                    data-categoria="todos">Todos</a> <a href="#" class="filter-btn ui-btn ui-mini"
+                    data-categoria="web">Web</a> <a href="#" class="filter-btn ui-btn ui-mini"
+                    data-categoria="mobile">Mobile</a> </div>
+            <!-- Contêiner principal (os projetos serão organizados automaticamente por linha via JS) -->
+            <div id="projetos-container"> 
+                
+                <!-- Projeto 1 -->
+                <div class="project-card web fade-in"> 
+                    <a href="https://juliareisx.github.io/DiaMundialDoAutismo/"
+                        target="_blank"> <img src="imagens/projeto1.png" alt="Projeto 1"></a>
+                    <h3>Site sobre o dia Mundial do Autismo</h3>
+                    <p>Site desenvolvido por mim para apresentação de um projeto no SENAC vitória</p> 
+                </div> 
+                <!-- Projeto 2 -->
+                <div class="project-card mobile fade-in"> <a href="https://juliareisx.github.io/LiberdadeDeImprensa/"
+                        target="_blank"> <img src="imagens/projeto2.png" alt="Projeto 2"> </a>
+                    <h3>Landing Page sobre Liberdade de Imprensa</h3>
+                    <p>Site desenvolvido por mim para apresentação de um projeto no SENAC vitória</p> 
+                </div> 
+                <!-- Projeto 3 -->
+                <div class="project-card mobile fade-in"> <a href="https://juliareisx.github.io/ExperienciaSenac/"
+                        target="_blank"> <img src="imagens/projeto3.png" alt="Projeto 3"> </a>
+                    <h3>App Mobile</h3>
+                    <p>Site produzido com JQuery Mobile com intuito de fixação de conteúdo</p> 
+                </div> 
+
+                <!-- Projeto 4 -->
+                <div class="project-card mobile fade-in"> <a href="https://juliareisx.github.io/PizzaNostra/"
+                        target="_blank"> <img src="imagens/projeto4.png" alt="Projeto 4"> </a>
+                    <h3>Landing Page Pizzaria</h3>
+                    <p>Terceiro site produzido por mim em conjunto com a turma durante o curso técnico em Informática para Internet</p> 
+                </div> 
+
+                <!-- Projeto 5 -->
+                <div class="project-card mobile fade-in"> <a href="https://juliareisx.github.io/SiteParis/" target="_blank">
+                        <img src="imagens/projeto5.png" alt="Projeto 5"> </a>
+                    <h3>Landing Page Paris</h3>
+                    <p>Segundo site poduzido por mim em conjunto com a turma durante o meu curso técnico de Informática para Internet</p>
+                </div> 
+                
+                <!-- Projeto 6 -->
+                <div class="project-card web fade-in"> <a href="pdf/Winx Ebook SetembroAmarelo-T342.pdf" target="_blank">
+                        <img src="imagens/projeto6.png" alt="Projeto 6"> </a>
+                    <h3>E-book</h3>
+                    <p>Material digital desenvolvido no  SENAC Vitória para o Setembro Amarelo </p> 
+                </div> <br> <br> 
+                
+                <!-- Projeto 7 -->
+                <div class="project-card web fade-in"> <a href="pdf/SinalizaPrototipo.pdf" target="_blank">
+                        <img src="imagens/projeto7.png" alt="Projeto 7"> </a>
+                    <h3>Protótipo Sinaliza LeA - DLJ</h3>
+                    <p>Material digital desenvolvido por mim e pela minha equipe para o Desafio Liga Jovem. Nele nós apresentamos o nosso software que foi criado pensando em solucionar uma das 12 ODS</p> 
+                </div> 
+                
+                <!-- Projeto 8 -->
+                <div class="project-card web fade-in"> <a href="https://youtu.be/NwBSiko1VRI?si=o3KLAVKcDOsq90P4c:\Users\sala303b\Downloads\projeto8.png" target="_blank">
+                        <img src="imagens/projeto8.png" alt="Projeto 7"> </a>
+                    <h3>Vídeo Pitch Sinaliza LeA</h3>
+                    <p>Vídeo Pitch desenvolvido por mim e pela minha equipe para o Desafio Liga Jovem</p> 
+                </div>
+            </div> <!-- Fim do container de projetos -->
+        </div>
+        \
+        <div data-role="footer" data-position="fixed">
+            <h4>© 2025 Produzido por Júlia Cardoso Reis</h4>
+    </div>
+        </div>
+
+    <!-- JS personalizado -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
